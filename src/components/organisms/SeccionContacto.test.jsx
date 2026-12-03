@@ -13,7 +13,7 @@ const REDES = [
 ]
 
 const renderizar = () =>
-  render(<SeccionContacto redes={REDES} correo="jpriosh.duocuc.cl" />)
+  render(<SeccionContacto redes={REDES} correo="ju.riosh.duocuc.cl" />)
 
 describe('SeccionContacto', () => {
   it('muestra los enlaces a redes sociales', () => {
@@ -48,8 +48,8 @@ describe('SeccionContacto', () => {
     const usuario = userEvent.setup()
     renderizar()
 
-    await usuario.type(screen.getByLabelText('Nombre'), 'Juan Pablo')
-    await usuario.type(screen.getByLabelText('Correo'), 'jp@correo.cl')
+    await usuario.type(screen.getByLabelText('Nombre'), 'Juan Pablo Rios')
+    await usuario.type(screen.getByLabelText('Correo'), 'ju.riosh@duocuc.cl')
     await usuario.type(
       screen.getByLabelText('Mensaje'),
       'Hola, me gustaría conversar contigo.',

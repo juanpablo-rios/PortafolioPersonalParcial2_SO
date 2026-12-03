@@ -6,17 +6,17 @@ const perfil = {
   descripcion:
     'Estudiante de segundo año de Analista Programador en Duoc UC. Me interesa el desarrollo de software y estoy aprendiendo bases de datos, aplicaciones móviles y desarrollo web con React.',
   imagen: avatar,
-  correo: 'tu-correo@ejemplo.com',
+  correo: 'ju.riosh@duocuc.cl',
   redes: [
     {
       nombre: 'github',
       etiqueta: 'GitHub',
-      href: 'https://github.com/TU_USUARIO',
+      href: 'https://github.com/juanpablo-rios',
     },
     {
       nombre: 'linkedin',
       etiqueta: 'LinkedIn',
-      href: 'https://www.linkedin.com/in/TU_PERFIL',
+      href: 'https://www.linkedin.com',
     },
   ],
 };
