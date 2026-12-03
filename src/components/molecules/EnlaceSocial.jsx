@@ -9,4 +9,4 @@ const EnlaceSocial = ({ nombre, href, etiqueta }) => (
   </Space>
 )
 
-export default EnlaceSocials
+export default EnlaceSocial

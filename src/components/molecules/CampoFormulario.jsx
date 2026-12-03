@@ -17,10 +17,12 @@ const CampoFormulario = ({
   return (
     <Form.Item
       label={etiqueta}
+      htmlFor={nombre}
       validateStatus={error ? 'error' : ''}
       help={error}
     >
       <Control
+        id={nombre}
         ref={inputRef}
         name={nombre}
         value={valor}
