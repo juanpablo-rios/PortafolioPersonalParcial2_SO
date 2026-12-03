@@ -1,8 +1,8 @@
 import '@testing-library/jest-dom/vitest'
 
-Object.defineProperty(window, 'matchMedia', {
-  writable: true,
-  value: (query) => ({
+window.matchMedia =
+  window.matchMedia ||
+  ((query) => ({
     matches: false,
     media: query,
     onchange: null,
@@ -11,9 +11,16 @@ Object.defineProperty(window, 'matchMedia', {
     addEventListener: () => {},
     removeEventListener: () => {},
     dispatchEvent: () => false,
-  }),
-})
+  }))
+
+class ResizeObserverMock {
+  observe() {}
+  unobserve() {}
+  disconnect() {}
+}
+
+globalThis.ResizeObserver = ResizeObserverMock
+window.ResizeObserver = ResizeObserverMock
 
 const getComputedStyleOriginal = window.getComputedStyle
-
 window.getComputedStyle = (elemento) => getComputedStyleOriginal(elemento)

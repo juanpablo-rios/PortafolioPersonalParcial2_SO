@@ -13,7 +13,7 @@ const REDES = [
 ]
 
 const renderizar = () =>
-  render(<SeccionContacto redes={REDES} correo="jp@correo.cl" />)
+  render(<SeccionContacto redes={REDES} correo="jpriosh.duocuc.cl" />)
 
 describe('SeccionContacto', () => {
   it('muestra los enlaces a redes sociales', () => {

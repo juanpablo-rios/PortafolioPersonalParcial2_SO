@@ -4,7 +4,7 @@ import Titulo from '../atoms/Titulo'
 import Texto from '../atoms/Texto'
 
 const TarjetaPerfil = ({ nombre, rol, descripcion, imagen }) => (
-  <Space direction="vertical" align="center" size="middle">
+  <Space orientation="vertical" align="center" size="middle">
     <Avatar src={imagen} alt={`Foto de ${nombre}`} />
     <Titulo nivel={1} style={{ margin: 0 }}>
       {nombre}
